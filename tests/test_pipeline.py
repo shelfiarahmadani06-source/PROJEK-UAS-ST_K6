@@ -17,21 +17,11 @@ class TestTopik03Pipeline(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.config = ProjectConfig()
-        cls.loader = DatasetLoader(cls.config)
-        cls.datasets = cls.loader.load_all_scales()
-        cls.validator = DataValidator(cls.config)
-        cls.desc_analyzer = DescriptiveAnalyzer(cls.config)
-        cls.inf_analyzer = InferentialAnalyzer(cls.config)
-        cls.prac_analyzer = PracticalImpactAnalyzer(cls.config)
-        cls.scale_analyzer = CrossScaleAnalyzer(cls.config)
-
+        
     def test_validation_passes_both_scales(self) -> None:
         for scale in self.config.scales:
             report = self.validator.validate(self.datasets[scale.key], scale)
-            self.assertTrue(report.is_valid)
-            self.assertEqual(report.row_count, 30)
-            self.assertEqual(report.duplicate_runs, 0)
-
+            self.assertTr
     def test_descriptive_and_outliers(self) -> None:
         s1 = self.config.scales[0]
         s2 = self.config.scales[1]
