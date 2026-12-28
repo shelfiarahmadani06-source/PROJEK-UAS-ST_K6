@@ -34,8 +34,8 @@
     "os_name": "Windows",
     "os_release": "11",
     "architecture": "AMD64",
-    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
-    "python_version": "3.13.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "python_version": "3.13.7",
     "numpy_version": "2.5.5",
     "pandas_version": "3.1.2",
     "scipy_version": "1.18.1"
